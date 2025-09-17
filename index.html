@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scholarly</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f9fa; /* A light grey background for the page */
+        }
+
+        /* Custom color theme variables based on component class names */
+        :root {
+            --color-primary: #1E40AF;   /* A deep blue (e.g., from blue-800) */
+            --color-secondary: #DB2777; /* A vibrant pink (e.g., from pink-600) */
+            --color-accent: #F59E0B;    /* A warm amber (e.g., from amber-500) */
+            --color-neutral: #1F2937;   /* A dark slate grey (e.g., from gray-800) */
+            --color-success: #16A34A;   /* A rich green (e.g., from green-700) */
+            --color-warning: #FBBF24;   /* A bright yellow (e.g., from amber-400) */
+            --color-danger: #DC2626;    /* A strong red (e.g., from red-600) */
+        }
+        
+        /* Utility classes to apply the theme colors */
+        .bg-primary { background-color: var(--color-primary); }
+        .text-primary { color: var(--color-primary); }
+        .border-primary { border-color: var(--color-primary); }
+        .focus\:ring-primary:focus { --tw-ring-color: var(--color-primary); }
+        .focus\:border-primary:focus { border-color: var(--color-primary); }
+        .hover\:bg-blue-800:hover { background-color: #1E3A8A; } /* Darker blue for hover */
+
+        .bg-secondary { background-color: var(--color-secondary); }
+        .text-secondary { color: var(--color-secondary); }
+        .hover\:bg-pink-700:hover { background-color: #BE185D; } /* Darker pink for hover */
+        
+        .bg-accent { background-color: var(--color-accent); }
+        .text-accent { color: var(--color-accent); }
+
+        .bg-neutral { background-color: var(--color-neutral); }
+        .text-neutral { color: var(--color-neutral); }
+        
+        .bg-success { background-color: var(--color-success); }
+        .text-success { color: var(--color-success); }
+
+        .bg-warning { background-color: var(--color-warning); }
+        .text-warning { color: var(--color-warning); }
+        
+        .bg-danger { background-color: var(--color-danger); }
+        .text-danger { color: var(--color-danger); }
+
+        /* Animation for components fading in */
+        .animate-fade-in {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+    <script type="importmap">
+    {
+      "imports": {
+        "react": "https://aistudiocdn.com/react@^19.1.1",
+        "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+        "react/": "https://aistudiocdn.com/react@^19.1.1/",
+        "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.9.1",
+        "recharts": "https://aistudiocdn.com/recharts@^3.2.1",
+        "@stripe/stripe-js": "https://cdn.jsdelivr.net/npm/@stripe/stripe-js@^3.5.0/dist/esm/stripe.js",
+        "@stripe/react-stripe-js": "https://cdn.jsdelivr.net/npm/@stripe/react-stripe-js@^3.0.0/dist/react-stripe.mjs"
+      }
+    }
+    </script>
+</head>
+<body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
